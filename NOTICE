@@ -1,0 +1,14 @@
+Quantshell Nexus coin
+Copyright 2026 Quantshell
+
+This product includes data and compiled code from other projects, unchanged:
+
+- app/vendor/cip113-preview.json: the Cardano Foundation's record of its CIP-113
+  contracts on Preview. https://github.com/cardano-foundation/cip113-programmable-tokens
+  Apache License 2.0.
+- app/vendor/midnight-dust-preview.json: a compiled contract from Midnight, with its
+  source and title. https://github.com/midnightntwrk/midnight-reserve-contracts
+  Apache License 2.0.
+
+Quantshell is not connected with the Cardano Foundation, Midnight or Input Output.
+Their names say only which networks and contracts this software works with.

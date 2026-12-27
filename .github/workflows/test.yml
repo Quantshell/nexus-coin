@@ -1,0 +1,44 @@
+name: Contract tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  AIKEN: npx --yes @aiken-lang/aiken@1.1.23
+
+jobs:
+  contract:
+    name: Tests, and the same code as on Preview
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Run the contract's tests
+        working-directory: contracts
+        run: $AIKEN check
+      - name: Build the contract, and compare it with the file in the repository
+        working-directory: contracts
+        run: |
+          $AIKEN build
+          git diff --exit-code plutus.json
+      - name: Compare the hashes with the ones on Preview
+        working-directory: app
+        run: |
+          npm ci
+          node policy.mjs preview
+
+  with-cip113:
+    name: Together with the Cardano Foundation's contracts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: contracts/check-with-cip113.sh

@@ -1,0 +1,81 @@
+{
+  "network": "preview",
+  "policy": "ef52c4c03219aa794ea465aff9a37a736f046b64ecd83570afa751a1",
+  "steps": [
+    {
+      "what": "the operator makes a coin of 20 for Payer 1",
+      "tx": "5a2d1b8f26d7336790ff084c85a8512dd986bccb585184a4bf74dc5c6cfd4ae5",
+      "fee": "319069"
+    },
+    {
+      "check": "Payer 1 has a coin and no plain ADA",
+      "good": true
+    },
+    {
+      "check": "without a sponsor it cannot be built: No suitable UTxOs available for collateral. All available UTxOs are either already selected or have reference scripts.",
+      "good": true
+    },
+    {
+      "what": "Payer 1 sends 5 to Payer 2",
+      "tx": "2d9fa963b9d78404bb467ca084d258e9acfe0b9f2860ce405564bc9cc24edd52",
+      "fee": "438276"
+    },
+    {
+      "check": "the sponsor put in nothing, and still has the 2 ADA",
+      "good": true
+    },
+    {
+      "check": "Payer 2 received exactly 5, Payer 1 keeps 12",
+      "good": true
+    },
+    {
+      "check": "the 3 redeemed came back as 3 NIGHT, and 3 ADA less the fee",
+      "good": true
+    },
+    {
+      "what": "Payer 1 sends 4 to Payer 2, alone",
+      "tx": "9829316b1e8d5e13d15a92df38442e48fc354b1c2ae9042fc305e7ff5786adf8",
+      "fee": "441576"
+    },
+    {
+      "check": "the coin paid the fee, the plain output was not spent",
+      "good": true
+    },
+    {
+      "check": "Payer 2 has 9, Payer 1 has 5",
+      "good": true
+    },
+    {
+      "what": "a coin of 5 with 2 ADA extra in it, for Payer 1",
+      "tx": "414ca3cba9096e13749c15c5717d191f00b84c0975e34778c0d7c450c65177fd",
+      "fee": "320653"
+    },
+    {
+      "what": "Payer 1 sends that coin of 5, and the extra ADA pays",
+      "tx": "f8a63cc5939945841dbd49143b31726814648e7823c80c552b1c8d4230a14f2c",
+      "fee": "323311"
+    },
+    {
+      "check": "nothing was redeemed: Payer 2 has 14, and no plain ADA went in",
+      "good": true
+    },
+    {
+      "what": "Payer 2 redeems 14, fee from the coin",
+      "tx": "2031f7216efcd87375f437cd6572b224d63ce9f30a68d19d498a8c829b630d7a",
+      "fee": "435946"
+    },
+    {
+      "check": "Payer 2 has no coin left, and plain ADA",
+      "good": true
+    },
+    {
+      "what": "Payer 1 redeems 5, fee from the coin",
+      "tx": "99c14435bbf3f7f1f113dfffd7990686fe222d09073e175dfd4024a1cee9ea61",
+      "fee": "408452"
+    },
+    {
+      "check": "Payer 1 has no coin left, and plain ADA",
+      "good": true
+    }
+  ]
+}

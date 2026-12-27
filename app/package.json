@@ -1,0 +1,20 @@
+{
+  "name": "nexus-coin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Makes, sends and redeems tNEXUS on Cardano test networks.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "hashes": "node policy.mjs preview"
+  },
+  "dependencies": {
+    "@easy1staking/cip113-sdk-ts": "^0.16.0",
+    "@evolution-sdk/evolution": "^0.5.16",
+    "@midnight-ntwrk/ledger-v8": "^8.1.3",
+    "effect": "^3.22.6"
+  }
+}

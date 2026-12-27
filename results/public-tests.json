@@ -1,0 +1,261 @@
+{
+  "network": "preview",
+  "policy": "ef52c4c03219aa794ea465aff9a37a736f046b64ecd83570afa751a1",
+  "started": "2026-12-27T06:22:41.056Z",
+  "steps": [
+    {
+      "what": "test ADA and test NIGHT for six testers",
+      "tx": "a5da09230f4c422a6b7aa786e6bc22a08f1e3a4543e1b9413b254064231b5078"
+    },
+    {
+      "what": "Tester 1 makes 20",
+      "tx": "ae1f07ee51a01033aae68e6bc2ecfdd4526600287af320b7a7464c5bfa90b924"
+    },
+    {
+      "what": "Tester 2 makes 10",
+      "tx": "4dbcdf84d363a9e9c1c5856c444c63914d95fec3a489c77eda78d7f2f2951877"
+    },
+    {
+      "what": "Tester 3 makes 0.000001, the smallest amount",
+      "tx": "ad41cc10d34e8ecc62531f257a464ec4c587ad0104c51dc79050a6a99cc4fa18"
+    },
+    {
+      "what": "Tester 4 makes 5",
+      "tx": "a43a3dde5918696ef481cd99425dd478d0c527802a9a9e314816b7f2fe411d9e"
+    },
+    {
+      "what": "Tester 5 makes 20 coins of 1",
+      "tx": "827f03672eb5b4bea65e579952aed6d2d597609415061b1707d8d19ea34a7cde"
+    },
+    {
+      "check": "all five were made, in 1 block(s): 5000207",
+      "good": true
+    },
+    {
+      "what": "Tester 1 redeems 7.25 of 20",
+      "tx": "f180067c3f4f1caf6a22ab0d8fb981922ae8383df8ecc4a9f343c7f7b410a189"
+    },
+    {
+      "check": "Tester 1 has 12.75 left",
+      "good": true
+    },
+    {
+      "what": "Tester 1 sends 2.75 to Tester 4",
+      "tx": "e6b3f073175e41bfa603b73bb0e2b8873c290aec96a8c2e8f736c505c690095d"
+    },
+    {
+      "what": "twin: Mallory makes 5 honestly, with the same fixed budget",
+      "tx": "0327f7f4435dcb2e59c51f4a9210fc055faf06014647736705fde0c2502d6bf1"
+    },
+    {
+      "what": "twin: Mallory splits the coin of 5 honestly, with the same fixed budget",
+      "tx": "5c4e14e256d2486fe869aa67faadc07c3f5c79becd99bd8cc12c6c7a4fcc7761"
+    },
+    {
+      "what": "Tester 1 redeems all: 10 from 1 coin(s)",
+      "tx": "8a8b69041bc3e3a7cabcf9635edcbd80c066dc5158b72347ae2ac886efa14679"
+    },
+    {
+      "what": "Tester 2 redeems all: 10 from 1 coin(s)",
+      "tx": "2ca0d3397b398063daf631f7021fd1d0c538243fecd8ae5443caa4ac7fead96b"
+    },
+    {
+      "what": "Tester 3 redeems all: 0.000001 from 1 coin(s)",
+      "tx": "20a1cdf7720a908358b61cbe1bf33b4c13906cf3e9fb250e5ae702000c12ec68"
+    },
+    {
+      "what": "Tester 4 redeems all: 7.75 from 2 coin(s)",
+      "tx": "42e0575c31fcb2ee2672d172922c30d8dd0dd5efb2702d56f019a23ca735b8ee"
+    },
+    {
+      "what": "Tester 5 redeems all: 20 from 20 coin(s)",
+      "tx": "266ab59dc2da71bc556ebba84a28bf139a7e071bfd3f3251d1293de54a59b7c1"
+    },
+    {
+      "what": "Mallory redeems all: 5 from 2 coin(s)",
+      "tx": "e624310a06dfc3ac38fe1091bcdcfeffca4c4164467acad5abcc4fadce6195a1"
+    },
+    {
+      "check": "all six left, in 1 block(s): 5000221",
+      "good": true
+    },
+    {
+      "check": "no redemption used an input or a signature of ours",
+      "good": true
+    },
+    {
+      "check": "the fee of every transaction is known",
+      "good": true
+    },
+    {
+      "check": "all ADA (less fees) and all NIGHT came back, to the last unit",
+      "good": true
+    },
+    {
+      "check": "no tester holds a coin",
+      "good": true
+    },
+    {
+      "check": "every coin on the network is backed, and they add up to the network's own count: 117",
+      "good": true
+    }
+  ],
+  "refused": [
+    {
+      "name": "make a coin with 0.000001 ADA too little",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "make a coin with 0.000001 NIGHT too little",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "make a coin with no NIGHT",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "make a coin without running our rule",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "make a coin at an ordinary address, outside the rules",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "keep the coin, take its ADA",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "keep the coin, take its NIGHT",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "redeem 1, take the backing of 5",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "open a coin with the standard's splitting action",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "send Tester 1's coin to Mallory",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "redeem Tester 1's coin",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "seize Tester 1's coin with the standard's third-party action",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "switch our rule off, which would freeze every coin",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    },
+    {
+      "name": "we ourselves give the operator the power to seize coins",
+      "refused": true,
+      "by_script": true,
+      "reasons": [
+        "ValidationTagMismatch"
+      ]
+    }
+  ],
+  "exit": [
+    {
+      "holder": "Tester 1",
+      "fees_paid": "1543007",
+      "ada_after_fees": "-2750000",
+      "night": "-2750000"
+    },
+    {
+      "holder": "Tester 2",
+      "fees_paid": "775824",
+      "ada_after_fees": "0",
+      "night": "0"
+    },
+    {
+      "holder": "Tester 3",
+      "fees_paid": "778820",
+      "ada_after_fees": "0",
+      "night": "0"
+    },
+    {
+      "holder": "Tester 4",
+      "fees_paid": "792308",
+      "ada_after_fees": "2750000",
+      "night": "2750000"
+    },
+    {
+      "holder": "Tester 5",
+      "fees_paid": "1384976",
+      "ada_after_fees": "0",
+      "night": "0"
+    },
+    {
+      "holder": "Mallory",
+      "fees_paid": "4199690",
+      "ada_after_fees": "0",
+      "night": "0"
+    }
+  ],
+  "supply": {
+    "before": "117000000",
+    "after": "117000000",
+    "counted_by_the_network": "117000000"
+  },
+  "finished": "2026-12-27T06:30:09.812Z"
+}
