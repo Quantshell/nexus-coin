@@ -1,4 +1,4 @@
-# Security
+# Security of the NEXUS coin
 
 **Test networks only.** tNEXUS has no value in money. No outside firm has audited the contract.
 

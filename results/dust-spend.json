@@ -1,0 +1,37 @@
+{
+  "what": "DUST made by the NIGHT in a NEXUS coin paid for a smart contract on Midnight Preview, and for one call to it.",
+  "date": "2026-12-27",
+  "network": "Midnight Preview",
+  "contract": {
+    "source": "midnight/note.compact",
+    "compiler": "Compact 0.37.0",
+    "address": "12510ef36a09981afe43cc5bfeef0abebd92127a2ec845c6938e5cfe7c34ddb0",
+    "page": "https://explorer.1am.xyz/contract/12510ef36a09981afe43cc5bfeef0abebd92127a2ec845c6938e5cfe7c34ddb0?network=preview"
+  },
+  "deploy": {
+    "transaction": "7748649094e60f21e1b66717a3b70ac941c8c2805f05ab58d2f572a16da0a1eb",
+    "block": 720676,
+    "fee_dust": "1.148111771428572",
+    "page": "https://explorer.1am.xyz/tx/7748649094e60f21e1b66717a3b70ac941c8c2805f05ab58d2f572a16da0a1eb?network=preview"
+  },
+  "call": {
+    "circuit": "write",
+    "transaction": "ab4a44b5a5f91a44e10d049e288aabb56268eaf354f7a55379cda97c912ae9e3",
+    "block": 720689,
+    "fee_dust": "0.286232685714286",
+    "page": "https://explorer.1am.xyz/tx/ab4a44b5a5f91a44e10d049e288aabb56268eaf354f7a55379cda97c912ae9e3?network=preview"
+  },
+  "state_after": {
+    "note": "Written on Midnight, paid with DUST made by NIGHT inside a NEXUS coin. A test.",
+    "written": 1
+  },
+  "source_of_the_dust": {
+    "holder": "test agent 3",
+    "holder_dust_before": 4.24,
+    "night_that_makes_dust_for_this_holder": "12.5, all of it in one coin",
+    "coin": "5aa9ec45b2ddb94bcfd0ce204e18d56bbba10f28d2d6c7118bde0c97badecd93#0",
+    "coin_amount": "12.5 tNEXUS",
+    "backing_night_id": "12a3e3b57f8657ac522d968978031568f3c84357596da6a557e58aaf8caf95f5",
+    "how_to_check": "The id is blake2b-256 of the bytes 'asset_create', the coin's Cardano transaction hash, and the output number in two bytes. The holder's wallet gives this id for the DUST that it spent. Midnight hides which DUST a transaction spends, so the public record alone does not show the link."
+  }
+}

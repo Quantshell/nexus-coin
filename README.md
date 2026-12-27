@@ -1,8 +1,8 @@
-# Nexus coin
+# NEXUS coin
 
 **One coin that holds 1 ADA and 1 NIGHT, and stays useful while you hold it.** Its ADA can stake and vote on Cardano. Its NIGHT makes DUST on Midnight. You can turn the coin back into both parts yourself, without asking anyone.
 
-It runs on Cardano's public test network, Preview, as **tNEXUS**.
+NEXUS runs on Cardano's public test network, Preview, as **tNEXUS**.
 
 [About the coin](https://quantshell.app/nexus/currency) · [The coin on the explorer](https://preview.cexplorer.io/policy/ef52c4c03219aa794ea465aff9a37a736f046b64ecd83570afa751a1) · [The first coins](https://preview.cexplorer.io/tx/8f4ea7258fcc6b06cff23df773b56c417ece69603e6868a6231284d2db847f07) · [CIP-113, the standard it uses](https://cips.cardano.org/cip/CIP-0113)
 
@@ -18,6 +18,7 @@ It runs on Cardano's public test network, Preview, as **tNEXUS**.
 | **Vote** | The network counts the ADA in a coin for the DRep that its holder chose. [See the count](https://preview.adastat.net/dreps/drep1ygd2ccckm7nmsa0gykle32y4t0clksghggg09q6kmtzukvqmhy3n5). |
 | **Stake** | Three holders gave the ADA in their coins to a stake pool. Rewards were tested on a private network only. |
 | **Make DUST** | NIGHT in a coin makes DUST for the holder, once the holder has registered with Midnight. |
+| **Use that DUST** | DUST from one coin paid to put a small smart contract on Midnight's Preview network, and to call it. [See the contract](https://explorer.1am.xyz/contract/12510ef36a09981afe43cc5bfeef0abebd92127a2ec845c6938e5cfe7c34ddb0?network=preview). |
 | **Pay the fee** | A coin can pay its own network fee. [See one that did](https://preview.cexplorer.io/tx/2d9fa963b9d78404bb467ca084d258e9acfe0b9f2860ce405564bc9cc24edd52). |
 | **Refuse cheating** | We sent 14 dishonest transactions to the network. The scripts refused each one. |
 
@@ -82,6 +83,7 @@ After that, one step at a time:
 - `contracts/`: the contract and its tests.
 - `app/`: the program. `ops.mjs` builds the transactions, `volt.mjs` is the command, `public.mjs` and `fee.mjs` are the tests on Preview.
 - `app/vendor/`: public records from the Cardano Foundation and Midnight, see [NOTICE](NOTICE).
+- `midnight/`: the small contract that DUST from a coin paid for.
 - `results/`: what the tests on Preview gave.
 
 Made by [Quantshell](https://quantshell.app). Apache License 2.0.

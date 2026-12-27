@@ -51,7 +51,7 @@ export async function readState(v) {
   }
   return {
     version: 1, network: v.net.network, read_at: new Date().toISOString().replace(/\.\d+Z/, "Z"), slot: await slotNow(v),
-    currency: { name: "tNEXUS", title: "Nexus (test)", policy_id: v.s.policy, asset_name: COIN_NAME, decimals: 6, supply: String(supply) },
+    currency: { name: "tNEXUS", title: "NEXUS (test)", policy_id: v.s.policy, asset_name: COIN_NAME, decimals: 6, supply: String(supply) },
     reserves: { ada: String(a), night: String(n) },
     holders: [...holders.values()].sort((x, y) => (y.amount > x.amount ? 1 : -1)).map((h) => ({ ...h, amount: String(h.amount), ada: String(h.ada) })),
     events: readLog(v),
