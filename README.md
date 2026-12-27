@@ -1,5 +1,7 @@
 # NEXUS coin
 
+This project integrates with the Midnight Network.
+
 **One coin that holds 1 ADA and 1 NIGHT, and stays useful while you hold it.** Its ADA can stake and vote on Cardano. Its NIGHT makes DUST on Midnight. You can turn the coin back into both parts yourself, without asking anyone.
 
 NEXUS runs on Cardano's public test network, Preview, as **tNEXUS**.
@@ -83,7 +85,7 @@ After that, one step at a time:
 - `contracts/`: the contract and its tests.
 - `app/`: the program. `ops.mjs` builds the transactions, `volt.mjs` is the command, `public.mjs` and `fee.mjs` are the tests on Preview.
 - `app/vendor/`: public records from the Cardano Foundation and Midnight, see [NOTICE](NOTICE).
-- `midnight/`: the small contract that DUST from a coin paid for.
+- `midnight/`: the small contract that DUST from a coin paid for. It is written in Compact and was compiled with Compact 0.37.0.
 - `results/`: what the tests on Preview gave.
 
-Made by [Quantshell](https://quantshell.app). Apache License 2.0.
+Made by [Quantshell](https://quantshell.app). Quantshell is not connected with Midnight, the Cardano Foundation or Input Output. Apache License 2.0.
